@@ -1,91 +1,80 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Links, publications, events, and selected writing connected with Altcomics.">
-<title>altcomics</title>
-<link rel="icon" href="../favicon.png" type="image/png">
-<style>
-  .book {  max-width: 800px;
-    margin: auto;
-}
-img {
-max-width: 100%;
-}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Links, publications, events, and selected writing connected with Altcomics.">
+  <title>altcomics</title>
+  <link rel="icon" href="../favicon.png" type="image/png">
+  <style>
+    .book {
+      max-width: 800px;
+      margin: auto;
+    }
 
-p,
-img {
-display: block;
-}
+    .spread {
+      position: relative;
+      width: 100%;
+      height: 0;
+      padding-bottom: calc(11 / 17 * 100%);
+      display: flex;
+      margin: 50px auto;
+    }
 
-p {
-margin: 10% 1em;
-}
+    .page {
+      position: absolute;
+      top: 0;
+      width: 50%;
+      height: 100%;
+      overflow: hidden;
+      background-size: 100% 100%;
+      flex: 1;
+      aspect-ratio: 85 / 110;
+      background-color: rgba(128, 128, 128, 0.2);
+      outline: 1px solid rgba(128, 128, 128, 0.5);
+      display: flex;
+      flex-direction: column;
+    }
 
-img {
-margin: 10% 1em;
-}
+    .page:first-child {
+      left: 0;
+    }
 
-.spread>img {
-position: absolute;
-  z-index: -1;
-  margin: 0;
-}
+    .page:last-child {
+      right: 0;
+    }
 
-.center {
-text-align: center;
-}
+    .ghost {
+      visibility: hidden;
+    }
 
-.spread {
-position: relative;
-  width: 100%;
-  height: 0;
-  padding-bottom: calc(11 / 17 * 100%);
-display: flex;
-margin: 50px auto;
-}
+    p,
+    img {
+      display: block;
+      margin: 10% 1em;
+      margin: 10% 1em;
+    }
 
-.page {
-position: absolute;
-  top: 0;
-  width: 50%;
-  height: 100%;
-  overflow: hidden; 
-background-size: 100% 100%;
-flex: 1;
-aspect-ratio: 85 / 110;
-background-color: rgba(128, 128, 128, 0.2);
-outline: 1px solid rgba(128, 128, 128, 0.5);
-display: flex;
-flex-direction: column;
-}
+    img {
+      max-width: 100%;
+    }
 
-.page:first-child {
-  left: 0;
-}
+    .spread>img {
+      position: absolute;
+      z-index: -1;
+      margin: 0;
+    }
 
-.page:last-child {
-  right: 0;
-}
+    .page img {
+      display: block;
+      max-width: 100%;
+      flex: 1;
+      min-height: 0;
+      object-fit: contain;
+    }
 
-.page img {
-display: block;
-max-width: 100%;
-flex: 1;
-min-height: 0;
-object-fit: contain;
-}
-
-.reverse {
-  flex-flow: column-reverse;
-}
-
-.ghost {
-visibility: hidden;
-}
-
-</style>
+  </style>
 </head>
 <body>
 <div class="book">
@@ -108,35 +97,35 @@ altcomics
 <div class="page">
 <p>every post i make is empty enough to belong to me
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s500x750/bd20d14a7674f5e4b1d1010a97608b103a913d80.png" srcset="https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s75x75_c1/4a725cd49c9983308c18844927a3c4c7cfc43dcc.png 75w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s100x200/781af9f6524d5531877cff74c969e2492e21ed40.png 100w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s250x400/98f041851788a92006865fb9295fa0f7c073288c.png 250w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s400x600/ee443a7d58146445a726fd6663a46085cfb2cfb2.png 400w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s500x750/bd20d14a7674f5e4b1d1010a97608b103a913d80.png 500w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s540x810/694b43aa02d124c2aa676ecf85eed73f6121eb78.png 540w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s640x960/8c7dce8fb98fbc38a161bf87b86036a47517c8c2.png 640w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s1280x1920/7785f62f109ad522243f7b661dc4445c22515588.png 815w" sizes="(max-width: 815px) 100vw, 815px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s500x750/bd20d14a7674f5e4b1d1010a97608b103a913d80.png" srcset="https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s75x75_c1/4a725cd49c9983308c18844927a3c4c7cfc43dcc.png 75w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s100x200/781af9f6524d5531877cff74c969e2492e21ed40.png 100w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s250x400/98f041851788a92006865fb9295fa0f7c073288c.png 250w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s400x600/ee443a7d58146445a726fd6663a46085cfb2cfb2.png 400w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s500x750/bd20d14a7674f5e4b1d1010a97608b103a913d80.png 500w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s540x810/694b43aa02d124c2aa676ecf85eed73f6121eb78.png 540w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s640x960/8c7dce8fb98fbc38a161bf87b86036a47517c8c2.png 640w, https://64.media.tumblr.com/1b09644c904827dc632518e1523ed6d7/247a43419c31fb84-c9/s1280x1920/7785f62f109ad522243f7b661dc4445c22515588.png 815w" sizes="(max-width: 815px) 100vw, 815px" alt="image">
 </div>
 </div>
 <div class="spread">
 <div class="page">
 <p>every post illustrates a form
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s500x750/bbdb3c1b6c6fad1a0944df7968ad6ed6d0d0f4df.png" srcset="https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s75x75_c1/a9e2a045d908bcb64baf70253ea0749bfbad02a7.png 75w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s100x200/8a6de655e20f7c7faf0ccf62c9f32ef80c778864.png 100w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s250x400/63a81c11864c9491d27710c59ed0a321e8407399.png 250w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s400x600/7b3b1233572fdb677bb87e5d98b54408d0d47213.png 400w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s500x750/bbdb3c1b6c6fad1a0944df7968ad6ed6d0d0f4df.png 500w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s540x810/f24cb2bd6c1ee568200a2ea2a64a8418c8db4c83.png 540w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s640x960/9335cfa1720a780e48a912d9c6a93de41082257e.png 640w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s1280x1920/fed59274616914c72a59fd536022871d0e4874f9.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s500x750/bbdb3c1b6c6fad1a0944df7968ad6ed6d0d0f4df.png" srcset="https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s75x75_c1/a9e2a045d908bcb64baf70253ea0749bfbad02a7.png 75w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s100x200/8a6de655e20f7c7faf0ccf62c9f32ef80c778864.png 100w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s250x400/63a81c11864c9491d27710c59ed0a321e8407399.png 250w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s400x600/7b3b1233572fdb677bb87e5d98b54408d0d47213.png 400w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s500x750/bbdb3c1b6c6fad1a0944df7968ad6ed6d0d0f4df.png 500w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s540x810/f24cb2bd6c1ee568200a2ea2a64a8418c8db4c83.png 540w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s640x960/9335cfa1720a780e48a912d9c6a93de41082257e.png 640w, https://64.media.tumblr.com/289f772ab2e495d9eb9b9bb4a6ea699c/247a43419c31fb84-c6/s1280x1920/fed59274616914c72a59fd536022871d0e4874f9.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image">
 </div>
 <div class="page">
 <p>architecture frames a void
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s500x750/e4be4910ca7aa7a5a4eedfc5f3bf2c28ef00d29b.png" srcset="https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s75x75_c1/1872c02690705b8ad89cd5047d187f793fd91625.png 75w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s100x200/845ede158f1ce1d539761c13aebac600e1e1a1fb.png 100w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s250x400/d943851a4bbdc31831df989dad5715f98e743a6c.png 250w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s400x600/782bdba979040b66fd8ed3fde859571a6cb8eeac.png 400w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s500x750/e4be4910ca7aa7a5a4eedfc5f3bf2c28ef00d29b.png 500w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s540x810/be11d2cda964fd3b61a3f8e759410d394f667f57.png 540w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s640x960/c9bd385c5e959b14bc801e2ad5ed39ae03411a11.png 640w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s1280x1920/28189e913c2b2dd7029ecd916710a2650574fe06.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s500x750/e4be4910ca7aa7a5a4eedfc5f3bf2c28ef00d29b.png" srcset="https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s75x75_c1/1872c02690705b8ad89cd5047d187f793fd91625.png 75w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s100x200/845ede158f1ce1d539761c13aebac600e1e1a1fb.png 100w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s250x400/d943851a4bbdc31831df989dad5715f98e743a6c.png 250w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s400x600/782bdba979040b66fd8ed3fde859571a6cb8eeac.png 400w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s500x750/e4be4910ca7aa7a5a4eedfc5f3bf2c28ef00d29b.png 500w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s540x810/be11d2cda964fd3b61a3f8e759410d394f667f57.png 540w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s640x960/c9bd385c5e959b14bc801e2ad5ed39ae03411a11.png 640w, https://64.media.tumblr.com/4522a417fa3585817d996b4a6817ff76/95aa7918d8dd1ad8-0d/s1280x1920/28189e913c2b2dd7029ecd916710a2650574fe06.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image">
 </div>
 </div>
 <div class="spread">
 <div class="page">
 <p>that's why we have paintings
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s500x750/939a31490b8d30303eb207d984e2f1bd771d4df4.png" srcset="https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s75x75_c1/55b689af074f0b88fffe365c5f9bd9edf777fb42.png 75w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s100x200/849e1845b8f0dac021a8460781bc3a8777530bad.png 100w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s250x400/bfbb7ff4b4e5611b1a5945b724e0265c834fe3df.png 250w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s400x600/e81a2fef5b98d4d44b6f9b18b4c4d502ccc1d1a9.png 400w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s500x750/939a31490b8d30303eb207d984e2f1bd771d4df4.png 500w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s540x810/15d18ef06f6de6363d696dcfe3818a3df1cb9f41.png 540w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s640x960/8896c55eb4e085514c8e0921ab6e8da1587822d6.png 640w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s1280x1920/4a451b412ea65a0dc610678c2ae1fc67cb3b823d.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s500x750/939a31490b8d30303eb207d984e2f1bd771d4df4.png" srcset="https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s75x75_c1/55b689af074f0b88fffe365c5f9bd9edf777fb42.png 75w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s100x200/849e1845b8f0dac021a8460781bc3a8777530bad.png 100w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s250x400/bfbb7ff4b4e5611b1a5945b724e0265c834fe3df.png 250w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s400x600/e81a2fef5b98d4d44b6f9b18b4c4d502ccc1d1a9.png 400w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s500x750/939a31490b8d30303eb207d984e2f1bd771d4df4.png 500w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s540x810/15d18ef06f6de6363d696dcfe3818a3df1cb9f41.png 540w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s640x960/8896c55eb4e085514c8e0921ab6e8da1587822d6.png 640w, https://64.media.tumblr.com/3378e986aa6aff817807ddaffe1f9fd1/95aa7918d8dd1ad8-d7/s1280x1920/4a451b412ea65a0dc610678c2ae1fc67cb3b823d.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image">
 </div>
 <div class="page">
 <p>history frames another void
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s500x750/17c96bb001a925623b92e3badf503ab90671b2a3.png" srcset="https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s75x75_c1/9cb4cf6c4dc83b83572a9fcb5470a522cf386ff2.png 75w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s100x200/78eb3b17db668c35bb98b16aa55aeac383e585a0.png 100w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s250x400/83e8102ff835ea78ab1d9be2a66c8bbdc304089a.png 250w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s400x600/f6e4d0fba6988a1c17fbf8010672ff596cce5cef.png 400w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s500x750/17c96bb001a925623b92e3badf503ab90671b2a3.png 500w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s540x810/6c1fe99fa738f110552c3d86bb103460cc683560.png 540w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s640x960/c0b408a38d2fdd21557f5b2876768156c3c1832c.png 600w" sizes="(max-width: 600px) 100vw, 600px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s500x750/17c96bb001a925623b92e3badf503ab90671b2a3.png" srcset="https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s75x75_c1/9cb4cf6c4dc83b83572a9fcb5470a522cf386ff2.png 75w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s100x200/78eb3b17db668c35bb98b16aa55aeac383e585a0.png 100w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s250x400/83e8102ff835ea78ab1d9be2a66c8bbdc304089a.png 250w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s400x600/f6e4d0fba6988a1c17fbf8010672ff596cce5cef.png 400w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s500x750/17c96bb001a925623b92e3badf503ab90671b2a3.png 500w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s540x810/6c1fe99fa738f110552c3d86bb103460cc683560.png 540w, https://64.media.tumblr.com/33cd2ffbdcb12c9c73fcb8fddbd8c42c/95aa7918d8dd1ad8-cb/s640x960/c0b408a38d2fdd21557f5b2876768156c3c1832c.png 600w" sizes="(max-width: 600px) 100vw, 600px" alt="image">
 </div>
 </div>
 <div class="spread">
-<img class="post_media_photo image" src="https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s500x750/a9b5395444241feb28c6f32269daa725c437a8d1.png" srcset="https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s75x75_c1/783cb84182fb5ef77ef6beab1ab44ec993d57caf.png 75w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s100x200/d3612190ee0f89ac3da004aba5af4ff3c1cf5ac4.png 100w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s250x400/dcdbfe6637adb94ce40a77b45b8e5a6743f89f34.png 250w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s400x600/1c05d55a2e743458c6ec29e1d04438926fc11829.png 400w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s500x750/a9b5395444241feb28c6f32269daa725c437a8d1.png 500w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s540x810/0fc00c7bd96db8f83c27ee35ace23e42aadf5752.png 540w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s640x960/feac71e246699ab0e5489e71af97054cbc38fc15.png 640w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s1280x1920/d15538352c63df9a48756431c65e9de91ddf6810.png 1000w" sizes="(max-width: 1000px) 100vw, 1000px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s500x750/a9b5395444241feb28c6f32269daa725c437a8d1.png" srcset="https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s75x75_c1/783cb84182fb5ef77ef6beab1ab44ec993d57caf.png 75w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s100x200/d3612190ee0f89ac3da004aba5af4ff3c1cf5ac4.png 100w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s250x400/dcdbfe6637adb94ce40a77b45b8e5a6743f89f34.png 250w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s400x600/1c05d55a2e743458c6ec29e1d04438926fc11829.png 400w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s500x750/a9b5395444241feb28c6f32269daa725c437a8d1.png 500w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s540x810/0fc00c7bd96db8f83c27ee35ace23e42aadf5752.png 540w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s640x960/feac71e246699ab0e5489e71af97054cbc38fc15.png 640w, https://64.media.tumblr.com/40764ec33339e9887caee5a5d3dc9e5f/7743a6640b48ddca-28/s1280x1920/d15538352c63df9a48756431c65e9de91ddf6810.png 1000w" sizes="(max-width: 1000px) 100vw, 1000px" alt="image">
 <div class="page">
 </div>
 <div class="page">
@@ -146,12 +135,12 @@ altcomics
 <div class="page">
 <p>that's why we have novels
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s500x750/7ac6d9a672624761f09435da2a541883d6b362ad.png" srcset="https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s75x75_c1/548e5f04569a9099c3c789d4370c235001d33ee1.png 75w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s100x200/19ed8d02e813b1ca0067f8fe73f5076090aa2820.png 100w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s250x400/dcea46f7ddbfa956324b6e2114b91eeb2f00903a.png 250w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s400x600/a8cfc805138db5083c6a591fc6949d1db9804fc2.png 400w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s500x750/7ac6d9a672624761f09435da2a541883d6b362ad.png 500w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s540x810/5c9d69763a461fdcdd48085164d75b2540698a27.png 540w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s640x960/005501aadd8d85b5611e805262756217b5e6b6b3.png 640w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s1280x1920/3cea02bf00a558e41c683cef4af02b973c3ce27d.png 1280w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s2048x3072/45767cb332886c7524e713bf407310f5d64fa4b3.png 2048w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s500x750/7ac6d9a672624761f09435da2a541883d6b362ad.png" srcset="https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s75x75_c1/548e5f04569a9099c3c789d4370c235001d33ee1.png 75w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s100x200/19ed8d02e813b1ca0067f8fe73f5076090aa2820.png 100w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s250x400/dcea46f7ddbfa956324b6e2114b91eeb2f00903a.png 250w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s400x600/a8cfc805138db5083c6a591fc6949d1db9804fc2.png 400w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s500x750/7ac6d9a672624761f09435da2a541883d6b362ad.png 500w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s540x810/5c9d69763a461fdcdd48085164d75b2540698a27.png 540w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s640x960/005501aadd8d85b5611e805262756217b5e6b6b3.png 640w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s1280x1920/3cea02bf00a558e41c683cef4af02b973c3ce27d.png 1280w, https://64.media.tumblr.com/c528c5cc0d4c56e1840de5ba6466b26e/95aa7918d8dd1ad8-c6/s2048x3072/45767cb332886c7524e713bf407310f5d64fa4b3.png 2048w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image">
 </div>
 <div class="page">
 <p>novels to contain time and paintings to contain space
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s500x750/0925920314d63ffdc8829c4a506ee4344f9b17cd.png" srcset="https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s75x75_c1/89043c909cee052cf900657179d8fa3343f32815.png 75w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s100x200/2709111e1fcee3d84857dd33fbe40fd6d07fd594.png 100w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s250x400/faf791fbaff22e139ae9fe1b8caaef7d5829ac06.png 250w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s400x600/e8f1bf375702257fbf9a40d570c771aeef366c37.png 400w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s500x750/0925920314d63ffdc8829c4a506ee4344f9b17cd.png 500w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s540x810/530f3d7f70bbbd35f2a36eebf4da053fac1d73d8.png 540w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s640x960/071003f6b8ed7f65bd14e67847f478085e5c5ddd.png 600w" sizes="(max-width: 600px) 100vw, 600px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s500x750/0925920314d63ffdc8829c4a506ee4344f9b17cd.png" srcset="https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s75x75_c1/89043c909cee052cf900657179d8fa3343f32815.png 75w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s100x200/2709111e1fcee3d84857dd33fbe40fd6d07fd594.png 100w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s250x400/faf791fbaff22e139ae9fe1b8caaef7d5829ac06.png 250w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s400x600/e8f1bf375702257fbf9a40d570c771aeef366c37.png 400w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s500x750/0925920314d63ffdc8829c4a506ee4344f9b17cd.png 500w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s540x810/530f3d7f70bbbd35f2a36eebf4da053fac1d73d8.png 540w, https://64.media.tumblr.com/f5d441b4e290a996778dae42a1a83b35/95aa7918d8dd1ad8-a4/s640x960/071003f6b8ed7f65bd14e67847f478085e5c5ddd.png 600w" sizes="(max-width: 600px) 100vw, 600px" alt="image">
 </div>
 </div>
 <div class="spread">
@@ -161,19 +150,19 @@ altcomics
 </div>
 <div class="page">
 <p>lacking shadows, they belong to each other</p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s500x750/67af9c8573234cd2316ca2b138c189095bd3a31a.png" srcset="https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s75x75_c1/58dc6d21d3c9d2a5898d60695ab7e5d7474a0970.png 75w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s100x200/41ca7987f3ac0accaa77e2b5e8e921540154b71b.png 100w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s250x400/7ca21f37602dde8ee2a096e26d445d20f64b0284.png 250w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s400x600/6786abbd0f632767428caabd81c69429717ade48.png 400w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s500x750/67af9c8573234cd2316ca2b138c189095bd3a31a.png 500w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s540x810/63991e664c710bc0a509a91463f941ac8b392f9d.png 540w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s640x960/c6de1bf0813f70cbadd8f2972ad4938a906bab8a.png 640w" sizes="(max-width: 640px) 100vw, 640px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s500x750/67af9c8573234cd2316ca2b138c189095bd3a31a.png" srcset="https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s75x75_c1/58dc6d21d3c9d2a5898d60695ab7e5d7474a0970.png 75w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s100x200/41ca7987f3ac0accaa77e2b5e8e921540154b71b.png 100w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s250x400/7ca21f37602dde8ee2a096e26d445d20f64b0284.png 250w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s400x600/6786abbd0f632767428caabd81c69429717ade48.png 400w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s500x750/67af9c8573234cd2316ca2b138c189095bd3a31a.png 500w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s540x810/63991e664c710bc0a509a91463f941ac8b392f9d.png 540w, https://64.media.tumblr.com/1025d550a71297fff4188f8f769ca83f/95aa7918d8dd1ad8-5b/s640x960/c6de1bf0813f70cbadd8f2972ad4938a906bab8a.png 640w" sizes="(max-width: 640px) 100vw, 640px" alt="image">
 </div>
 </div>
 <div class="spread">
 <div class="page">
 <p>they illuminate all but ourselves
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s500x750/2c13f44cb52944c8ad2cc19404c4b107f9e9b723.png" srcset="https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s75x75_c1/360abd5dd0b25f2814280a06c3fb95434e18142e.png 75w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s100x200/65c90b5564e9310cfcf37467b5c6101f6cd6867a.png 100w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s250x400/e71338ba938b0a73ddf1b386ef26b464128902be.png 250w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s400x600/2ce0fb8f15d5a358d495af4140b7b694265f4754.png 400w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s500x750/2c13f44cb52944c8ad2cc19404c4b107f9e9b723.png 500w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s540x810/b9154a368fabe8feb3e5f5e77b5caf80b1b6ecb2.png 540w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s640x960/3c7390007027a50a0e90af9c9595c32348a0d36b.png 595w" sizes="(max-width: 595px) 100vw, 595px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s500x750/2c13f44cb52944c8ad2cc19404c4b107f9e9b723.png" srcset="https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s75x75_c1/360abd5dd0b25f2814280a06c3fb95434e18142e.png 75w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s100x200/65c90b5564e9310cfcf37467b5c6101f6cd6867a.png 100w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s250x400/e71338ba938b0a73ddf1b386ef26b464128902be.png 250w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s400x600/2ce0fb8f15d5a358d495af4140b7b694265f4754.png 400w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s500x750/2c13f44cb52944c8ad2cc19404c4b107f9e9b723.png 500w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s540x810/b9154a368fabe8feb3e5f5e77b5caf80b1b6ecb2.png 540w, https://64.media.tumblr.com/a1e27f129cb753eba27a59948c8f332d/95aa7918d8dd1ad8-c3/s640x960/3c7390007027a50a0e90af9c9595c32348a0d36b.png 595w" sizes="(max-width: 595px) 100vw, 595px" alt="image">
 </div>
 <div class="page">
 <p>we are virtual
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s500x750/6f2a3cc342e27849de376b7699cb429ea2880c5e.png" srcset="https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s75x75_c1/37dee44e3548314fc321781b45220e6149e154bf.png 75w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s100x200/c19ad7540e4d48abe0ef84f9b554d2d97c202c1c.png 100w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s250x400/ee2a77d5b2cb1bbe67e44a881249daf0827d575b.png 250w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s400x600/42a4bd11dbd9b3ae21aec95bc5f8e17806e29850.png 400w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s500x750/6f2a3cc342e27849de376b7699cb429ea2880c5e.png 500w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s540x810/cbd71587d7a5e1413697f039f3595965bfecba78.png 540w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s640x960/01c2b35c765e45363c4e5b21e8d66ff07c759807.png 640w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s1280x1920/8316aab9da941050d92604d494528fc4eba2fe51.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s500x750/6f2a3cc342e27849de376b7699cb429ea2880c5e.png" srcset="https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s75x75_c1/37dee44e3548314fc321781b45220e6149e154bf.png 75w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s100x200/c19ad7540e4d48abe0ef84f9b554d2d97c202c1c.png 100w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s250x400/ee2a77d5b2cb1bbe67e44a881249daf0827d575b.png 250w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s400x600/42a4bd11dbd9b3ae21aec95bc5f8e17806e29850.png 400w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s500x750/6f2a3cc342e27849de376b7699cb429ea2880c5e.png 500w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s540x810/cbd71587d7a5e1413697f039f3595965bfecba78.png 540w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s640x960/01c2b35c765e45363c4e5b21e8d66ff07c759807.png 640w, https://64.media.tumblr.com/23afea67ff5aca4da693dfcbcede199e/95aa7918d8dd1ad8-2d/s1280x1920/8316aab9da941050d92604d494528fc4eba2fe51.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image">
 <p>we live in a floating world
 </p>
 </div>
@@ -182,7 +171,7 @@ altcomics
 <div class="page">
 <p>our bodies frame us but do not contain us
 </p>
-<img class="post_media_photo image" src="https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s500x750/b0d7f0fa44599cbe4fd36d8adba595ac5024c625.png" srcset="https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s75x75_c1/6583ded5ca593578aa7fabb585318e9d42f3cbb2.png 75w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s100x200/ba421353d2128aff70dc1b1ed9fcba4d43ce091f.png 100w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s250x400/6479bec35664edec82aec0b388870dd65a0feab1.png 250w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s400x600/f5d8d0021e9aef8f9ba919e0c1eef6ffeb21240c.png 400w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s500x750/b0d7f0fa44599cbe4fd36d8adba595ac5024c625.png 500w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s540x810/a2a730ad1bcd23556da5fbcf1e65cd2c96d9a19e.png 540w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s640x960/f5b547005da9f655deaba52f02e5211671060018.png 640w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s1280x1920/6387d0a7e12409a2d268bc3bebff188af54516df.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image" loading="lazy" decoding="async">
+<img class="post_media_photo image" src="https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s500x750/b0d7f0fa44599cbe4fd36d8adba595ac5024c625.png" srcset="https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s75x75_c1/6583ded5ca593578aa7fabb585318e9d42f3cbb2.png 75w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s100x200/ba421353d2128aff70dc1b1ed9fcba4d43ce091f.png 100w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s250x400/6479bec35664edec82aec0b388870dd65a0feab1.png 250w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s400x600/f5d8d0021e9aef8f9ba919e0c1eef6ffeb21240c.png 400w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s500x750/b0d7f0fa44599cbe4fd36d8adba595ac5024c625.png 500w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s540x810/a2a730ad1bcd23556da5fbcf1e65cd2c96d9a19e.png 540w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s640x960/f5b547005da9f655deaba52f02e5211671060018.png 640w, https://64.media.tumblr.com/82e9d5ebd6899f6e48df220f4d50efa7/95aa7918d8dd1ad8-b0/s1280x1920/6387d0a7e12409a2d268bc3bebff188af54516df.png 1280w" sizes="(max-width: 1280px) 100vw, 1280px" alt="image">
 </div>
 <div class="ghost page">
 </div>
